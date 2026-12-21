@@ -27,3 +27,4 @@ Open `index.html` in a desktop or mobile browser. No install needed.
 
 ## Credits
 Icons: Game-icons.net (CC BY 3.0). All other art and effects are drawn in code.
+Made in the Josh AI Lab course.
